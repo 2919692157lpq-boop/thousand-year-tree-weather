@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151d18">
+  <meta name="description" content="An interactive weather study from Thousand-Year Tree. Watch rain, light and soil moisture change a seed's prospects.">
+  <title>Weather Lab · Thousand-Year Tree</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <header class="site-header wrap">
+    <div class="brand"><span class="rings" aria-hidden="true"></span><span data-copy="brand">Thousand-Year Tree</span></div>
+    <button class="language" type="button" id="language" aria-label="切换到中文" lang="zh-CN">中文</button>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="eyebrow" data-copy="eyebrow">FIELD STUDY · WEATHER &amp; GERMINATION</p>
+        <h1 id="title" data-copy="title">Weather under the canopy</h1>
+      </div>
+      <p class="intro" data-copy="intro">Follow one seed through sun, rain and mist. Change the weather and watch the ground respond.</p>
+    </section>
+
+    <div class="lab">
+      <figure class="stage" aria-label="Illustrated woodland and seed weather simulation" data-aria="stage">
+        <div class="picture">
+          <canvas id="landscape" width="1440" height="730" aria-hidden="true"></canvas>
+          <div class="scene-top"><span class="live-dot" aria-hidden="true"></span><span id="target-name">Clear</span><span id="transition-label" hidden>Transitioning</span></div>
+          <div class="seed-card">
+            <canvas id="seed-art" width="112" height="112" aria-hidden="true"></canvas>
+            <div><span class="caption" data-copy="seed">SEED ON THE FOREST FLOOR</span><strong id="phase">Resting</strong></div>
+          </div>
+          <span class="scene-caption" data-copy="scene">THE VALLEY</span>
+        </div>
+        <figcaption class="below" aria-label="Weather and seed measurements" data-aria="meters">
+          <div class="reading"><div><span data-copy="light">Light</span><strong id="light-value">92%</strong></div><meter id="light" min="0" max="1" value=".92" aria-label="Light" data-aria="light"></meter></div>
+          <div class="reading moisture"><div><span data-copy="wetness">Wetness</span><strong id="wetness-value">12%</strong></div><meter id="wetness" min="0" max="1" value=".12" aria-label="Wetness" data-aria="wetness"></meter></div>
+          <div class="reading rain"><div><span data-copy="precipitation">Rain</span><strong id="precipitation-value">0%</strong></div><meter id="precipitation" min="0" max="1" value="0" aria-label="Rain" data-aria="precipitation"></meter></div>
+          <div class="reading fog"><div><span data-copy="fog">Mist</span><strong id="fog-value">8%</strong></div><meter id="fog" min="0" max="1" value=".08" aria-label="Mist" data-aria="fog"></meter></div>
+          <div class="reading hydration"><div><span data-copy="hydration">Hydration</span><strong id="hydration-value">0%</strong></div><meter id="hydration" min="0" max="1" value="0" aria-label="Seed hydration" data-aria="hydration"></meter></div>
+          <div class="reading seed"><div><span data-copy="growth">Seed growth</span><strong id="growth-value">0%</strong></div><meter id="growth" min="0" max="1" value="0" aria-label="Seed growth" data-aria="growth"></meter></div>
+        </figcaption>
+      </figure>
+
+      <aside class="controls" aria-labelledby="controls-title">
+        <h2 id="controls-title" data-copy="conditions">Weather</h2>
+        <div class="presets" role="group" aria-label="Weather presets" data-aria="conditions">
+          <button class="preset" id="preset-clear" type="button" data-preset="clear" aria-pressed="true"><span class="weather-icon icon-sun" aria-hidden="true"></span><span><strong data-copy="clear">Clear</strong><small data-copy="clearDescription">Warm light · dry ground</small></span></button>
+          <button class="preset" id="preset-rain" type="button" data-preset="rain" aria-pressed="false"><span class="weather-icon icon-rain" aria-hidden="true"></span><span><strong data-copy="rain">Rain</strong><small data-copy="rainDescription">Softer light · wet ground</small></span></button>
+          <button class="preset" id="preset-fog" type="button" data-preset="fog" aria-pressed="false"><span class="weather-icon icon-mist" aria-hidden="true"></span><span><strong data-copy="fog">Mist</strong><small data-copy="fogDescription">Low visibility · damp ground</small></span></button>
+        </div>
+        <div class="actions">
+          <button class="tour" id="tour" aria-pressed="false" type="button"><span class="play-icon" aria-hidden="true"></span><span id="tour-label">Play sun → rain → sun</span></button>
+          <p class="tour-status" id="tour-status" aria-live="polite"></p>
+          <div class="secondary-actions">
+            <button id="pause" type="button" data-copy="pause">Pause</button>
+            <button id="reset" type="button" data-copy="reset">Reset seed</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+    <p class="sim-note" data-copy="note">Weather changes take three seconds. Seed time runs at 6×. Wetness here describes the weather preset; seed hydration is tracked separately.</p>
+    <noscript>Enable JavaScript to run the weather simulation.</noscript>
+  </main>
+  <footer class="site-footer wrap"><span data-copy="footer">Procedural art · Browser simulation</span><a href="https://github.com/2919692157lpq-boop/thousand-year-tree-weather" data-copy="source">Project on GitHub ↗</a></footer>
+</body>
+</html>

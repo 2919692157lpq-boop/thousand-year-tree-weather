@@ -1,0 +1,13 @@
+{
+  "name": "thousand-year-tree-weather",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A playable, deterministic weather and seed simulation sample",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

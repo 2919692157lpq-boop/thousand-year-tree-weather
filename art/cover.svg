@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+  <title id="title">Thousand-Year Tree Weather Lab</title>
+  <desc id="desc">The same original woodland valley under clear skies, rain and mist.</desc>
+  <defs>
+    <linearGradient id="sky-clear" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#557b77"/><stop offset="1" stop-color="#e5c987"/></linearGradient>
+    <linearGradient id="sky-rain" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#3c5369"/><stop offset="1" stop-color="#9aa9a5"/></linearGradient>
+    <linearGradient id="sky-mist" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#829d99"/><stop offset="1" stop-color="#d5d9bb"/></linearGradient>
+    <g id="mountains">
+      <path fill="currentColor" opacity=".50" d="m0 208 45-25 47-54 41 24 18-9 50 39 34-7 48-43 46 25 51-55v180H0Z"/>
+      <path fill="currentColor" opacity=".77" d="m0 224 49-23 34 15 50-37 38 24 37-11 60 30 36-35 76 29v73H0Z"/>
+      <path fill="currentColor" d="M0 243c87 25 117-23 208-6 78 14 108 14 172-11v90H0Z"/>
+    </g>
+    <g id="meadow">
+      <path fill="currentColor" d="M0 265q67-24 132 2 71 29 132 4 81-33 116-17v66H0Z"/>
+      <path fill="#c5cb98" opacity=".64" d="M173 272c47 5 83 13 71 24-17 18-75 10-77 24H76c45-16 100-21 137-27 22-6-9-16-40-21Z"/>
+    </g>
+    <g id="oak">
+      <path fill="#423b29" d="M203 294q26-12 36-29c12-26 5-58 6-76l-25-22 8-5 22 14 7-25 9-3-3 32 26-22 6 5-30 39c-2 39 5 71 33 84l17 10-28-5-27-6-37 8Z"/>
+      <path fill="#aa8250" opacity=".6" d="M215 290q36-17 38-63l5-56 4-10-2 65q-3 41-20 55Z"/>
+      <path fill="currentColor" d="M172 162q-16-6-9-17 6-12 21-14-15-18 7-23 15-2 23 5-5-21 18-19 6 0 14 6 9-24 30-9 6 5 9 12 25-9 35 6 5 7-1 14 28-1 31 14 1 13-19 15 6 14-16 21-15 5-32 0-13 11-33 6-10-3-15-8-25 10-43 1-7-4-9-9Z"/>
+      <path fill="#acaa62" opacity=".47" d="M191 130q15-14 29-11 8-13 29-12 19-13 42 6 18 5 21 14-18 5-31-5-20 1-33 7-17 5-28-1-14 9-29 2Z"/>
+    </g>
+    <pattern id="streaks" width="42" height="54" patternUnits="userSpaceOnUse"><path d="m10 2-4 15m29 6-6 19m-6-20-2 8" stroke="#dbe9e6" stroke-width="1" opacity=".49"/></pattern>
+    <clipPath id="panel"><rect width="380" height="320" rx="12"/></clipPath>
+  </defs>
+  <rect width="1200" height="460" rx="18" fill="#14211c"/>
+  <g fill="#ecd29c" font-family="Georgia, serif"><text x="23" y="47" font-size="32">Thousand-Year Tree</text><text x="1177" y="46" font-size="18" text-anchor="end" letter-spacing="3">WEATHER LAB</text></g>
+  <g transform="translate(22 72)" clip-path="url(#panel)">
+    <rect width="380" height="320" fill="url(#sky-clear)"/><circle cx="147" cy="116" r="25" fill="#f9e2a9"/>
+    <use href="#mountains" color="#426059"/><use href="#meadow" color="#657e49"/><path fill="#273d2a" d="M0 301q59-28 130 14h250v5H0Zm185 19q115-43 195-35v35Z"/><use href="#oak" color="#50633a"/>
+  </g>
+  <g transform="translate(410 72)" clip-path="url(#panel)">
+    <rect width="380" height="320" fill="url(#sky-rain)"/><path d="M0 81q60 11 116-5t125 4q93-16 139 0v42q-68-15-154-5T0 114Z" fill="#83939b" opacity=".35"/>
+    <use href="#mountains" color="#455f66"/><use href="#meadow" color="#466752"/><path fill="#263d36" d="M0 301q59-28 130 14h250v5H0Zm185 19q115-43 195-35v35Z"/><use href="#oak" color="#41584a"/><rect width="380" height="320" fill="url(#streaks)"/>
+  </g>
+  <g transform="translate(798 72)" clip-path="url(#panel)">
+    <rect width="380" height="320" fill="url(#sky-mist)"/><use href="#mountains" color="#859b8b" opacity=".47"/><path fill="#d8ded0" opacity=".52" d="M0 200q121 30 210 3 75-22 170-1v45q-130 19-250 0-75-8-130 0Z"/>
+    <use href="#meadow" color="#718873"/><path fill="#4d6956" d="M0 301q59-28 130 14h250v5H0Zm185 19q115-43 195-35v35Z"/><use href="#oak" color="#5f745b"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="18" fill="#e9dcc1"><text x="23" y="429">Clear</text><text x="411" y="429">Rain</text><text x="799" y="429">Mist</text></g>
+</svg>
